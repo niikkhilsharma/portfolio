@@ -23,7 +23,7 @@ export const DATA = {
 	description:
 		'Frontend Software Engineer specializing in React.js, Next.js, TypeScript, AI-powered platforms, and developer tools — building scalable frontend systems and fast, polished user interfaces.',
 	summary: `Hi, I’m Nikhil Sharma, a Frontend Software Engineer focused on building scalable React.js, Next.js, and TypeScript applications for AI-powered products, SaaS platforms, and developer tools.\n\nAt [Scout7 AI](https://scout7.ai/), I built a multi-tenant Next.js architecture that reduced infrastructure costs by 60%, along with a 57-component internal CLI-based React component library that reduced development cycles by 40%.\n\nAt [BigOHealth](https://bigohealth.com/), I migrated the entire Next.js codebase from App Router to Pages Router — handling architecture decisions, implementation, and delivery within one month for a healthcare platform now used by 80,000+ patients.\n\nI’m also an open-source contributor to [Meta’s Lexical.js](https://github.com/facebook/lexical/pull/7880) and built [chat-docs-library](https://github.com/niikkhilsharma/chat-docs-library), a RAG-based AI PDF chat app using LangChain, MongoDB, and the OpenAI API.\n\nMy work sits at the intersection of frontend engineering, AI product development, performance optimization, and user experience — making interfaces fast, scalable, and effortless to use.`,
-	avatarUrl: '/me.png',
+	avatarUrl: '/me.jpeg',
 	skills: [
 		{ name: 'React', icon: ReactLight },
 		{ name: 'Next.js', icon: NextjsIconDark },

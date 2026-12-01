@@ -1,5 +1,5 @@
 import BlurFade from "@/components/magicui/blur-fade";
-import { ProjectCard } from "@/components/project-card";
+import { LazyProjectCard } from "@/components/section/lazy-project-card";
 import { DATA } from "@/data/resume";
 
 const BLUR_FADE_DELAY = 0.04;
@@ -38,9 +38,8 @@ export default function ProjectsSection() {
                             delay={BLUR_FADE_DELAY * 12 + id * 0.05}
                             className="h-full"
                         >
-                            <ProjectCard
+                            <LazyProjectCard
                                 href={project.href}
-                                key={project.title}
                                 title={project.title}
                                 description={project.description}
                                 dates={project.dates}
