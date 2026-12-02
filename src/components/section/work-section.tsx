@@ -73,10 +73,11 @@ export default function WorkSection() {
                   </div>
                 </div>
               </div>
-              <div className="flex items-center gap-1 text-xs tabular-nums text-muted-foreground text-right flex-none">
-                <span>
+              <div className="flex flex-col items-end gap-1 text-xs text-muted-foreground text-right flex-none">
+                <span className="tabular-nums">
                   {work.start} - {work.end ?? "Present"}
                 </span>
+                {work.location ? <span>{work.location}</span> : null}
               </div>
             </div>
           </AccordionTrigger>
