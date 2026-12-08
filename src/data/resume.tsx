@@ -10,8 +10,13 @@ import { Nodejs } from "@/components/ui/svgs/nodejs";
 // import { Golang } from "@/components/ui/svgs/golang";
 import { Postgresql } from "@/components/ui/svgs/postgresql";
 import { Docker } from "@/components/ui/svgs/docker";
-// import { Kubernetes } from "@/components/ui/svgs/kubernetes";
-// import { Java } from "@/components/ui/svgs/java";
+import { Kubernetes } from "@/components/ui/svgs/kubernetes";
+import { Aws } from "@/components/ui/svgs/aws";
+import { Java } from "@/components/ui/svgs/java";
+import { Rabbitmq } from "@/components/ui/svgs/rabbitmq";
+import { Kafka } from "@/components/ui/svgs/kafka";
+import { Python } from "@/components/ui/svgs/python";
+import { Golang } from "@/components/ui/svgs/golang";
 // import { Csharp } from "@/components/ui/svgs/csharp";
 
 export const DATA = {
@@ -31,12 +36,15 @@ export const DATA = {
     { name: "JavaScript", icon: Javascript },
     { name: "Node.js", icon: Nodejs },
     { name: "MongoDB", icon: Mongodb },
-    // { name: 'Python', icon: Python },
-    // { name: 'Go', icon: Golang },
     { name: "Postgres", icon: Postgresql },
     { name: "Docker", icon: Docker },
-    // { name: 'Kubernetes', icon: Kubernetes },
-    // { name: 'Java', icon: Java },
+    { name: "Kubernetes", icon: Kubernetes },
+    { name: "AWS", icon: Aws },
+    { name: "Java", icon: Java },
+    { name: "RabbitMQ", icon: Rabbitmq },
+    { name: "Kafka", icon: Kafka },
+    { name: "Python", icon: Python },
+    { name: "Go", icon: Golang },
     // { name: 'C++', icon: Csharp },
   ],
   navbar: [
