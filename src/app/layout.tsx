@@ -23,7 +23,7 @@ const geistMono = Geist_Mono({
 })
 
 const keyWordRichTitle = DATA.name + ' | Frontend Engineer | React, Next.js, TypeScript'
-const ProdUrl = 'https://www.itsnikhil.in'
+const ProdUrl = process.env.NEXT_PUBLIC_PROD_CUSTOM_DOMAIN_URL || 'https://www.itsnikhil.in'
 
 export const metadata: Metadata = {
 	metadataBase: new URL(DATA.url),
