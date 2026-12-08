@@ -11,15 +11,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
     },
     {
-      url: prodUrl + "/blog",
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
       url: prodUrl + "/resume",
       lastModified: new Date(),
       changeFrequency: "yearly",
+      priority: 0.8,
+    },
+    {
+      url: prodUrl + "/blog",
+      lastModified: new Date(),
+      changeFrequency: "weekly",
       priority: 0.8,
     },
     ...[
