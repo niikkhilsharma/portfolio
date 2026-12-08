@@ -26,6 +26,24 @@ const nextConfig = {
           },
         ],
       },
+      {
+        source: "/hls/:path*.m3u8",
+        headers: [
+          {
+            key: "Content-Type",
+            value: "application/vnd.apple.mpegurl",
+          },
+        ],
+      },
+      {
+        source: "/hls/:path*.ts",
+        headers: [
+          {
+            key: "Content-Type",
+            value: "video/mp2t",
+          },
+        ],
+      },
     ];
   },
 };

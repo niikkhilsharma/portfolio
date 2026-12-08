@@ -1,12 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 "use client";
 
+import { HlsVideo } from "@/components/hls-video";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
 import Markdown from "react-markdown";
+
+function isHlsPlaylist(src: string) {
+  return src.split("?")[0].endsWith(".m3u8");
+}
 
 function ProjectImage({ src, alt }: { src: string; alt: string }) {
   const [imageError, setImageError] = useState(false);
@@ -69,14 +74,18 @@ export function ProjectCard({
           className="block"
         >
           {video ? (
-            <video
-              src={video}
-              autoPlay
-              loop
-              muted
-              playsInline
-              className="w-full h-48 object-cover"
-            />
+            isHlsPlaylist(video) ? (
+              <HlsVideo src={video} className="w-full h-48 object-cover" />
+            ) : (
+              <video
+                src={video}
+                autoPlay
+                loop
+                muted
+                playsInline
+                className="w-full h-48 object-cover"
+              />
+            )
           ) : image ? (
             <ProjectImage src={image} alt={title} />
           ) : (

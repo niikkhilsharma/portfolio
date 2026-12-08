@@ -6,13 +6,13 @@ import { Typescript } from "@/components/ui/svgs/typescript";
 import { Javascript } from "@/components/ui/svgs/javascript";
 import { Mongodb } from "@/components/ui/svgs/mongodb";
 import { Nodejs } from "@/components/ui/svgs/nodejs";
-import { Python } from "@/components/ui/svgs/python";
-import { Golang } from "@/components/ui/svgs/golang";
+// import { Python } from "@/components/ui/svgs/python";
+// import { Golang } from "@/components/ui/svgs/golang";
 import { Postgresql } from "@/components/ui/svgs/postgresql";
 import { Docker } from "@/components/ui/svgs/docker";
-import { Kubernetes } from "@/components/ui/svgs/kubernetes";
-import { Java } from "@/components/ui/svgs/java";
-import { Csharp } from "@/components/ui/svgs/csharp";
+// import { Kubernetes } from "@/components/ui/svgs/kubernetes";
+// import { Java } from "@/components/ui/svgs/java";
+// import { Csharp } from "@/components/ui/svgs/csharp";
 
 export const DATA = {
   name: "Nikhil Sharma",
@@ -236,7 +236,7 @@ export const DATA = {
         },
       ],
       image: "",
-      video: "/assets/videos/assets-website.mov",
+      video: "/hls/assets-website/master.m3u8",
     },
     {
       title: "Chat Docs Library: AI PDF Chat App",
@@ -269,7 +269,7 @@ export const DATA = {
         },
       ],
       image: "",
-      video: "/assets/videos/Video Project.mp4",
+      video: "/hls/video-project/master.m3u8",
     },
   ],
   hackathons: [
