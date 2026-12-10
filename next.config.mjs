@@ -3,6 +3,10 @@ import { withContentCollections } from "@content-collections/next";
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  experimental: {
+    // App Router: inlines CSS in HTML on first load (not optimizeCss/Critters).
+    inlineCss: true,
+  },
   async headers() {
     return [
       {
