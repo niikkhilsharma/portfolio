@@ -76,7 +76,7 @@ ffmpeg -y -hide_banner -loglevel error -i "$SOURCE" \
   "$VARIANT_DIR/playlist.m3u8"
 
 FIRST_SEG=$(ls "$VARIANT_DIR"/segment_*.ts | head -1)
-read -r WIDTH HEIGHT < <(
+RESOLUTION=$(
   ffprobe -v error -select_streams v:0 \
     -show_entries stream=width,height -of csv=p=0:s=x "$FIRST_SEG"
 )
@@ -105,8 +105,8 @@ cat > "$OUT_DIR/master.m3u8" <<EOF
 #EXTM3U
 #EXT-X-VERSION:3
 
-#EXT-X-STREAM-INF:BANDWIDTH=${BANDWIDTH},AVERAGE-BANDWIDTH=${BANDWIDTH},RESOLUTION=${WIDTH}x${HEIGHT},CODECS="avc1.64001f,mp4a.40.2"
+#EXT-X-STREAM-INF:BANDWIDTH=${BANDWIDTH},AVERAGE-BANDWIDTH=${BANDWIDTH},RESOLUTION=${RESOLUTION},CODECS="avc1.64001f,mp4a.40.2"
 360p/playlist.m3u8
 EOF
 
-echo "Wrote $OUT_DIR/master.m3u8 and $VARIANT_DIR/playlist.m3u8 (${BANDWIDTH} bps, ${WIDTH}x${HEIGHT})"
+echo "Wrote $OUT_DIR/master.m3u8 and $VARIANT_DIR/playlist.m3u8 (${BANDWIDTH} bps, ${RESOLUTION})"
