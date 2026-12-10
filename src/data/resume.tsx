@@ -244,7 +244,7 @@ export const DATA = {
         },
       ],
       image: "",
-      video: "/hls/assets-website/master.m3u8",
+      video: "/hls/metagame-video/master.m3u8",
     },
     {
       title: "Chat Docs Library: AI PDF Chat App",
@@ -277,7 +277,7 @@ export const DATA = {
         },
       ],
       image: "",
-      video: "/hls/video-project/master.m3u8",
+      video: "/hls/chat-docs-library-video/master.m3u8",
     },
   ],
   hackathons: [
