@@ -1,6 +1,7 @@
 "use client";
 
 import { Button } from "@/components/ui/button";
+import { toast } from "sonner";
 import { useState, type FormEvent } from "react";
 
 type Status = "idle" | "uploading" | "success" | "error";
@@ -40,6 +41,9 @@ export function ResumeUploadForm() {
 
     setStatus("success");
     setMessage("Resume updated. The site link now serves this file.");
+    toast.success("Resume uploaded successfully.", {
+      position: "bottom-right",
+    });
     form.reset();
   }
 
