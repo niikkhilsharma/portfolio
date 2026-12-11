@@ -8,7 +8,7 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       // here, putting '/' allows all the sub routes like - '/blog' etc.
       allow: ["/"],
-      // disallow: [],
+      disallow: ["/resume/upload"],
     },
     sitemap: prodUrl + "/sitemap.xml",
   };

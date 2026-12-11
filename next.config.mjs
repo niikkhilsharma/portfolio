@@ -7,6 +7,13 @@ const nextConfig = {
     // App Router: inlines CSS in HTML on first load (not optimizeCss/Critters).
     inlineCss: true,
   },
+  async rewrites() {
+    return {
+      beforeFiles: [
+        { source: "/resume.pdf", destination: "/api/resume" },
+      ],
+    };
+  },
   async headers() {
     return [
       {
